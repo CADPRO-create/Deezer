@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deezer Music Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Mini-application avec API Deezer</p>
+        <h1>Deezer Music Explorer</h1>
+        <p class="subtitle">
+          Recherchez un titre, un artiste ou un album, puis écoutez un extrait audio de 30 secondes.
+        </p>
+      </div>
+
+      <button id="themeToggle" class="theme-toggle" type="button">
+        🌙 Mode sombre
+      </button>
+    </header>
+
+    <section class="search-panel" aria-label="Recherche musicale">
+      <label for="searchInput">Recherche</label>
+
+      <div class="search-row">
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Exemple : Daft Punk, Aya Nakamura, The Weeknd..."
+          autocomplete="off"
+        />
+        <button id="searchButton" type="button">Rechercher</button>
+      </div>
+
+      <p id="statusMessage" class="status-message" aria-live="polite">
+        Lancez une recherche pour afficher des titres depuis Deezer.
+      </p>
+    </section>
+
+    <section class="results-header">
+      <h2>Résultats</h2>
+      <p id="resultCount">0 titre trouvé</p>
+    </section>
+
+    <section id="resultsGrid" class="results-grid" aria-label="Résultats musicaux"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
